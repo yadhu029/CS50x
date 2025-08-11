@@ -1,0 +1,14 @@
+# OS / editors
+.DS_Store
+*.swp
+*.swo
+*~
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Node
+node_modules/
+# Build artifacts
+dist/
+build/
